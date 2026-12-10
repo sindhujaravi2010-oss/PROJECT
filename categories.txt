@@ -1,0 +1,23 @@
+BOOK CATEGORIES - MY BOOK STORE
+Our bookstore provides books in the following categories.
+1.SCIENCE
+Books about physics, chemistry, biology, astronomy and scientific discoveries.
+2.TECHNOLOGY
+Books about computers, artificial intelligence, machine learning and modern technology.
+3.PROGRAMMING
+Books about Python, Java, C, C++, web development and software development.
+4.FICTION
+Novels, adventure stories, fantasy and fictional literature.
+5.SELF HELP
+Books about personal development, confidence, habits and productivity.
+6.FINANCE
+Books about saving money, investing, financial education and business management.
+7.MOTIVATION
+Books that inspire readers to achieve goals and improve their lives.
+8.BIOGRAPHY
+Books about the lives, achievements and experiences of famous personalities.
+9.HISTORY
+Books about historical events, civilizations and important people.
+10.EDUCATIONAL
+Academic books, textbooks, reference books and study materials.
+Customers can request recommendations based on their preferred category.

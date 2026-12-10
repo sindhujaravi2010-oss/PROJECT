@@ -1,0 +1,69 @@
+BOOK CATALOG - MY BOOK STORE
+
+Welcome to My Book Store. We offer books for students, professionals, readers and book lovers.
+
+BOOK 1:
+Book Name: Atomic Habits
+Author: James Clear
+Book ID: B101
+Category: Self Help
+Description: This book explains how small daily habits can create big improvements in life. It teaches readers how to build good habits and break bad habits.
+Suitable For: Students, professionals and personal development readers.
+
+BOOK 2:
+Book Name: Rich Dad Poor Dad
+Author: Robert Kiyosaki
+Book ID: B102
+Category: Finance
+Description: This book introduces financial education, money management, investing and the importance of financial independence.
+Suitable For: Students, entrepreneurs and business beginners.
+
+BOOK 3:
+Book Name: Python Crash Course
+Author: Eric Matthes
+Book ID: B103
+Category: Programming
+Description: A beginner-friendly programming book that teaches Python fundamentals, programming concepts and practical projects.
+Suitable For: Beginners, computer science students and programmers.
+
+BOOK 4:
+Book Name: The Alchemist
+Author: Paulo Coelho
+Book ID: B104
+Category: Fiction
+Description: An inspirational novel about following dreams, discovering life goals and understanding personal journeys.
+Suitable For: Novel readers and literature lovers.
+
+BOOK 5:
+Book Name: A Brief History of Time
+Author: Stephen Hawking
+Book ID: B105
+Category: Science
+Description: Explains scientific concepts related to the universe, black holes, space and time.
+Suitable For: Science students and curious readers.
+
+BOOK 6:
+Book Name: Think and Grow Rich
+Author: Napoleon Hill
+Book ID: B106
+Category: Motivation
+Description: Discusses success principles, positive thinking, goal setting and personal achievement.
+Suitable For: Entrepreneurs and motivational readers.
+
+BOOK 7:
+Book Name: Wings of Fire
+Author: A.P.J. Abdul Kalam
+Book ID: B107
+Category: Biography
+Description: An autobiography describing the life, education, challenges and achievements of Dr. A.P.J. Abdul Kalam.
+Suitable For: Students and inspirational readers.
+
+BOOK 8:
+Book Name: The Power of Your Subconscious Mind
+Author: Joseph Murphy
+Book ID: B108
+Category: Self Help
+Description: Explores the role of the subconscious mind in habits, thinking, confidence and personal development.
+Suitable For: Personal development readers.
+
+

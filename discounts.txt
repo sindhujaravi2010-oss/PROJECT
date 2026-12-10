@@ -1,0 +1,21 @@
+BOOK DISCOUNTS AND OFFERS - MY BOOK STORE
+
+Our bookstore provides the following discounts and special offers to customers.
+
+1. General Discount: 10% discount on all books.
+
+2. Student Offer: Students receive a 5% additional discount by showing a valid student ID card.
+
+3. Bulk Purchase Offer: Customers buying 3 or more books receive a 15% discount.
+
+4. Festival Offer: Special 20% discount during festival seasons.
+
+5. Special Offer: Free delivery for purchases above Rs. 1,000.
+
+6. Membership Offer: Regular customers receive an additional 5% discount.
+
+IMPORTANT:
+
+- All offers are sample offers for the Bookstall project.
+- Offers are subject to availability and store conditions.
+- Customers should confirm the final price before purchasing.

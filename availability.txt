@@ -1,0 +1,46 @@
+BOOK AVAILABILITY - MY BOOK STORE
+
+The following sample inventory information is available.
+1.Atomic Habits
+  Book ID: B101
+  Available Copies: 20
+  Stock Status: In Stock
+    
+2.Rich Dad Poor Dad
+  Book ID: B102
+  Available Copies: 15
+  Stock Status: In Stock
+
+3.Python Crash Course
+  Book ID: B103
+  Available Copies: 10
+  Stock Status: In Stock
+
+4.The Alchemist
+  Book ID: B104
+  Available Copies: 25
+  Stock Status: In Stock
+
+5.A Brief History of Time
+  Book ID: B105
+  Available Copies: 8
+  Stock Status: In Stock
+
+6.Think and Grow Rich
+  Book ID: B106
+  Available Copies: 12
+  Stock Status: In Stock
+
+7.Wings of Fire
+  Book ID: B107
+  Available Copies: 0
+  Stock Status: Out of Stock
+
+8.The Power of Your Subconscious Mind
+  Book ID: B108
+  Available Copies: 18
+  Stock Status: In Stock
+  
+Customers can ask whether a particular book is available.
+IMPORTANT:
+This is sample inventory data. Actual stock must be checked before confirming an order.

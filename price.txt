@@ -1,0 +1,46 @@
+BOOK PRICE LIST - MY BOOK STORE
+The following are the sample selling prices of available books.
+1.Atomic Habits
+  Book ID: B101
+  Author: James Clear
+  Price: Rs. 450
+
+2.Rich Dad Poor Dad
+  Book ID: B102
+  Author: Robert Kiyosaki
+  Price: Rs. 350
+
+3.Python Crash Course
+  Book ID: B103
+  Author: Eric Matthes
+  Price: Rs. 550
+
+4.The Alchemist
+  Book ID: B104
+  Author: Paulo Coelho
+  Price: Rs. 300
+
+5.A Brief History of Time
+  Book ID: B105
+  Author: Stephen Hawking
+  Price: Rs. 400
+
+6.Think and Grow Rich
+  Book ID: B106
+  Author: Napoleon Hill
+  Price: Rs. 320
+
+7.Wings of Fire
+  Book ID: B107
+  Author: A.P.J. Abdul Kalam
+  Price: Rs. 280
+
+8.The Power of Your Subconscious Mind
+  Book ID: B108
+  Author: Joseph Murphy
+  Price: Rs. 350
+  
+IMPORTANT:
+All prices are sample prices in Indian Rupees.
+Prices may change according to editions and availability.
+Customers should confirm the final price before purchasing
