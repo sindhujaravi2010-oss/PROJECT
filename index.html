@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bookstall | AI Bookstore</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="navbar">
+        <div class="logo">📚 Bookstall</div>
+        <nav>
+            <a href="#home">Home</a>
+            <a href="#books">Books</a>
+            <a href="#offers">Offers</a>
+            <a href="#assistant">AI Assistant</a>
+        </nav>
+    </header>
+
+    <section class="hero" id="home">
+        <div class="hero-content">
+            <p class="tagline">WELCOME TO BOOKSTALL</p>
+            <h1>Find Your Next<br>Favourite Book.</h1>
+            <p>
+                Discover amazing books, explore new categories
+                and get instant recommendations from our AI assistant.
+            </p>
+            <a href="#assistant" class="hero-button">Ask AI Assistant</a>
+        </div>
+        <div class="hero-image">📖</div>
+    </section>
+
+    <section class="features" id="books">
+        <h2>Explore Our Bookstore</h2>
+        <p class="section-description">
+            Find books that inspire, educate and entertain you.
+        </p>
+
+        <div class="feature-grid">
+            <div class="feature-card">
+                <span>📘</span>
+                <h3>Book Collection</h3>
+                <p>Explore our collection of books.</p>
+            </div>
+
+            <div class="feature-card">
+                <span>🔍</span>
+                <h3>Smart Search</h3>
+                <p>Search by book name, author or book ID.</p>
+            </div>
+
+            <div class="feature-card">
+                <span>🤖</span>
+                <h3>AI Recommendations</h3>
+                <p>Find books based on your interests.</p>
+            </div>
+
+            <div class="feature-card">
+                <span>🎁</span>
+                <h3>Special Offers</h3>
+                <p>Discover discounts and bookstore offers.</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="offers" id="offers">
+        <h2>Special Book Offers</h2>
+        <div class="offer-grid">
+            <div class="offer-card">
+                <h3>10% OFF</h3>
+                <p>General discount on all books.</p>
+            </div>
+            <div class="offer-card">
+                <h3>15% OFF</h3>
+                <p>Bulk purchase offer on 3 or more books.</p>
+            </div>
+            <div class="offer-card">
+                <h3>FREE DELIVERY</h3>
+                <p>On purchases above ₹1,000.</p>
+            </div>
+        </div>
+        <p class="offer-note">
+            Sample project offers. Confirm final prices and eligibility before purchase.
+        </p>
+    </section>
+
+    <section class="assistant-section" id="assistant">
+        <div class="assistant-heading">
+            <span>🤖</span>
+            <h2>Bookstall AI Assistant</h2>
+            <p>Ask anything about our books, prices, stock and offers.</p>
+        </div>
+
+        <div class="chat-container">
+            <div class="chat-header">
+                <div class="bot-avatar">📚</div>
+                <div>
+                    <h3>Bookstall Assistant</h3>
+                    <p>Ask me about books</p>
+                </div>
+                <span class="online-dot"></span>
+            </div>
+
+            <div class="chat-messages" id="chatMessages">
+                <div class="message bot-message">
+                    Hello! Welcome to Bookstall. 👋
+                    <br><br>
+                    I can help you find books, check prices,
+                    availability and discounts.
+                    <br><br>
+                    What would you like to know?
+                </div>
+            </div>
+
+            <div class="suggestions">
+                <button onclick="sendSuggestion('Show me all books')">
+                    All books
+                </button>
+                <button onclick="sendSuggestion('Show programming books')">
+                    Programming books
+                </button>
+                <button onclick="sendSuggestion('What discounts are available?')">
+                    Discounts
+                </button>
+            </div>
+
+            <div class="chat-input-area">
+                <input
+                    type="text"
+                    id="userInput"
+                    placeholder="Ask about a book..."
+                    autocomplete="off"
+                >
+                <button id="sendButton" onclick="sendMessage()">
+                    Send ➤
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <h2>📚 Bookstall</h2>
+        <p>Your destination for knowledge and inspiration.</p>
+        <p>© 2026 Bookstall. All rights reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
